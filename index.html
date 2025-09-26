@@ -1,0 +1,1561 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <!-- Meta setup -->
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="keywords" content="">
+        <meta name="decription" content="">
+        <!-- Title -->
+        <title>BioFlush</title>
+        <!-- Fav Icon -->
+        <link rel="icon" href="images/favicon.ico">
+        <!-- Include Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+        <!-- Main StyleSheet -->
+        <style>
+            body {
+                font-family: "Lato", sans-serif;
+                font-size: 23px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 130.435%;
+                background: #fff;
+                color: #333333;
+            }
+
+            :root {
+                --font-montsarrat: "Montserrat", sans-serif;
+                --selection-bg: #0078d7;
+                --selection-color: #fff;
+                --scroll-top-bg: #0078d7;
+                --scroll-top-color: #fff;
+            }
+
+            html,
+            body,
+            header,
+            footer,
+            main,
+            nav,
+            section,
+            div,
+            menu,
+            span,
+            h1,
+            h2,
+            h3,
+            h4,
+            h5,
+            h6,
+            p,
+            a,
+            strong,
+            i,
+            ol,
+            ul,
+            li,
+            form,
+            label,
+            button {
+                margin: 0;
+                padding: 0;
+            }
+
+            ol,
+            ul {
+                list-style: none;
+            }
+
+            button:focus,
+            a:focus,
+            input:focus,
+            textarea:focus,
+            select:focus {
+                outline: none;
+            }
+
+            a {
+                text-decoration: none;
+                color: inherit;
+                transition: 0.2s all ease;
+                -webkit-transition: 0.2s all ease;
+                -moz-transition: 0.2s all ease;
+            }
+
+            a:visited,
+            a:hover,
+            a:active {
+                text-decoration: none;
+            }
+
+            img {
+                max-width: 100%;
+            }
+
+            ::selection {
+                color: var(--selection-color);
+                background: var(--selection-bg);
+            }
+
+            ::-webkit-selection {
+                color: var(--selection-color);
+                background: var(--selection-bg);
+            }
+
+            ::-moz-selection {
+                color: var(--selection-color);
+                background: var(--selection-bg);
+            }
+
+            /*===============
+        GOBAL CSS END  
+        ============== */
+
+            /*========= hero area style start hare ========= */
+
+            .hero-area {
+                padding-top: 50px;
+                padding-bottom: 25px;
+                background: url(images/section-bg.png) no-repeat;
+                background-size: cover;
+                background-position: bottom;
+            }
+
+            .hero-wrapper {
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+                max-width: 980px;
+                color: #fff;
+            }
+
+            .hero-wrapper h2 {
+                text-align: center;
+                font-family: var(--font-montsarrat);
+                font-size: 50px;
+                font-style: normal;
+                font-weight: 800;
+                line-height: 120%;
+                max-width: 800px;
+                margin-inline: auto;
+            }
+
+            .hero-wrapper h2 span {
+                color: #4AC2C5;
+            }
+
+            .hero-wrapper h5 {
+                text-align: center;
+                font-family: var(--font-montsarrat);
+                font-size: 32px;
+                font-style: italic;
+                font-weight: 500;
+                line-height: 109.375%;
+            }
+
+            .hero-wrapper h4 {
+                color: #FFF;
+                font-size: 32px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 109.375%;
+            }
+
+            .pera-box p {
+                font-size: 23px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 130.435%;
+            }
+
+            .pera-box {
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .hero-card {
+                display: flex;
+                gap: 37px;
+                align-items: center;
+                padding-block: 25px;
+            }
+
+            .hero-card-left ul {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                color: #fff;
+                align-items: start;
+            }
+
+            .hero-card-left ul li {
+                border-radius: 10px;
+                background: #4AC2C5;
+                padding: 10px;
+                color: #FFF;
+                font-size: 23px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: 130.435%;
+                position: relative;
+                padding-left: 30px;
+            }
+
+            .hero-card-left ul li::after {
+                content: "";
+                display: block;
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background: #fff;
+                position: absolute;
+                left: 13px;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+
+            .hero-image {
+                flex: 1;
+            }
+
+            .hero-bottom {
+                max-width: 980px;
+                display: flex;
+                flex-direction: column;
+                gap: 35px;
+            }
+
+            .hero-bottom p {
+                color: #FFF;
+                text-align: center;
+                font-size: 32px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 109.375%;
+            }
+
+            /*============= hero area style end hare =========== */
+
+            /*=========== solution area style start hare ======== */
+
+            .solution-area {
+                padding-block: 25px;
+            }
+
+            .solution-wrapper {
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+                max-width: 980px;
+                margin-inline: auto;
+            }
+
+            .section-title {
+                color: #333;
+                font-family: var(--font-montsarrat);
+                font-size: 50px;
+                font-style: normal;
+                font-weight: 800;
+                line-height: 120%;
+                max-width: 800px;
+                margin-inline: auto;
+                text-align: center;
+            }
+
+            .section-title span {
+                color: #4AC2C5;
+            }
+
+            .tried-things {
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .tried-things ul {
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+                list-style: disc;
+                padding-left: 20px;
+            }
+
+            .tried-things h4 {
+                font-size: 23px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 130.435%;
+            }
+
+            .tried-things ul li {
+                font-size: 23px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 130.435%;
+            }
+
+            .problem-card {
+                background: #142E53;
+                display: flex;
+                padding: 20px;
+                align-items: center;
+                gap: 25px;
+            }
+
+            .problem-image {
+                flex: 1;
+                max-width: 300px;
+                border: 7px solid #4AC2C5;
+            }
+
+            .problem-image img {
+                width: 100%;
+                height: 100%;
+            }
+
+            .problem-contents {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                gap: 29px;
+            }
+
+            .problem-contents h4 {
+                color: #4AC2C5;
+                text-align: center;
+                font-size: 32px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: 109.375%;
+            }
+
+            .problem-contents p {
+                color: #FFF;
+                text-align: center;
+                font-size: 23px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 130.435%;
+            }
+
+            strong {
+                font-weight: 900;
+            }
+
+            /*=========== solutions area style end hare ======= */
+
+            /*===== meet bioflush area style start hare ====== */
+
+            .meet-bioflush-area {
+                padding-block: 25px;
+                background: #EEE;
+            }
+
+            .meet-bioflush-wrapper {
+                display: flex;
+                flex-direction: column;
+                max-width: 980px;
+                margin-inline: auto;
+                gap: 25px;
+                position: relative;
+            }
+
+            .meet-peragraph {
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .meet-bioflush-image {
+                position: absolute;
+                top: 170px;
+                right: -100px;
+                width: 422px;
+                height: 422px;
+                aspect-ratio: 1/1;
+                border-radius: 353.5px;
+                border: 6px solid #F00;
+                overflow: hidden;
+            }
+
+            .meet-bioflush-image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .meet-bioflush-btm {
+                display: flex;
+                align-items: center;
+                gap: 60px;
+            }
+
+            .meet-bioflush-btm .meet-peragraph {
+                flex: 1;
+            }
+
+            .meet-peragraph ul {
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+                padding-left: 20px;
+                list-style: disc;
+            }
+
+            /*============== meet bioflush area style end hare ========== */
+
+            /*========= bioflush born area style start hare ============= */
+
+            .bioflush-born-area {
+                padding-block: 25px;
+                background: url(images/section-bg.png) no-repeat;
+                background-size: cover;
+                background-position: center;
+            }
+
+            .bioflush-wrapper {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 25px;
+                max-width: 980px;
+                margin-inline: auto;
+            }
+
+            /*============ bioflush born area end hare ======= */
+
+            /*========= how work area style start hare ======== */
+
+            .how-work-area {
+                padding-block: 25px;
+            }
+
+            .how-work-wrapper {
+                max-width: 980px;
+                margin-inline: auto;
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .how-work-wrapper .section-title {
+                max-width: 610px;
+            }
+
+            .work-peragraph {
+                display: flex;
+                flex-direction: column;
+                gap: 43px;
+            }
+
+            .work-peragraph ul {
+                display: flex;
+                flex-direction: column;
+                gap: 40px;
+                list-style: decimal;
+                padding-left: 20px;
+            }
+
+            .work-peragraph ul li {
+                font-weight: 900;
+            }
+
+            .work-peragraph ul li span {
+                font-weight: 400;
+            }
+
+            .how-work-wrapper h4 {
+                color: #4AC2C5;
+                text-align: center;
+                font-size: 32px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: 109.375%;
+            }
+
+            .how-work-bottom {
+                display: flex;
+                gap: 25px;
+                padding-block: 25px;
+            }
+
+            .work-result-content {
+                flex: 1;
+                background: #DBDBDB;
+                padding: 20px;
+            }
+
+            .work-result-content ul {
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .work-result-content ul li {
+                display: flex;
+                align-items: baseline;
+                gap: 5px;
+            }
+
+            .work-image {
+                max-width: 266px;
+            }
+
+            .work-image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .work-result-content ul li span {
+                flex: 1;
+            }
+
+            .work-btm-text {
+                color: #333;
+                text-align: center;
+                font-size: 32px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 93.75%;
+            }
+
+            /*=========== how work area style end hare ========= */
+
+            /*========= act now area style start hare ========= */
+
+            .act-now-area {
+                padding-block: 25px;
+                background: url(images/section-bg.png) no-repeat;
+                background-size: cover;
+                background-position: center;
+            }
+
+            .act-now-wrapper {
+                max-width: 980px;
+                margin-inline: auto;
+            }
+
+            .act-now-top-area {
+                display: flex;
+                padding: 20px 40px;
+                flex-direction: column;
+                justify-content: center;
+                gap: 25px;
+                border-radius: 10px;
+                background: #FFF;
+                position: relative;
+            }
+
+            .act-now-top-area p {
+                max-width: 468px;
+            }
+
+            .act-now-images {
+                display: flex;
+                align-items: end;
+                padding-bottom: 90px;
+                position: absolute;
+                top: 150px;
+                right: 84px;
+            }
+
+            .act-now-images .image-one {
+                width: 164px;
+                height: 247px;
+                flex-shrink: 0;
+                aspect-ratio: 164/247;
+                border-radius: 92.5px;
+            }
+
+            .act-now-images .image-two {
+                width: 151px;
+                height: 245px;
+                flex-shrink: 0;
+                aspect-ratio: 151/245;
+                border-radius: 75px;
+                margin-left: -25px;
+                margin-bottom: -90px;
+            }
+
+            .act-now-btm {
+                display: flex;
+                align-items: center;
+                gap: 25px;
+                padding-top: 25px;
+            }
+
+            .act-now-btm-left {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                gap: 35px;
+            }
+
+            .act-now-btm-left p {
+                color: #FFF;
+                font-size: 32px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 93.75%;
+            }
+
+            .act-btm-image {
+                max-width: 224px;
+                height: 245px;
+                position: relative;
+                z-index: 2;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .act-btm-image::before {
+                content: "";
+                display: block;
+                width: 208px;
+                height: 208px;
+                border-radius: 50%;
+                background: #4AC2C5;
+                position: absolute;
+                left: 50%;
+                top: 50%;
+                transform: translate(-50%, -50%);
+                z-index: -1;
+            }
+
+            .act-btm-image img {
+                max-width: 158px;
+            }
+
+            /*======= act now area style end hare ======== */
+
+            /*========= review area style start hare ====== */
+
+            .review-area {
+                padding-block: 25px;
+            }
+
+            .review-wrapper {
+                display: flex;
+                flex-direction: column;
+                gap: 29px;
+            }
+
+            .review-wrapper .section-title {
+                max-width: 496px;
+            }
+
+            .single-review-card {
+                display: flex;
+                max-width: 775px;
+                margin-inline: auto;
+                color: #fff;
+            }
+
+            .feedback-text {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                background: #142E53;
+                padding: 20px;
+            }
+
+            .feedback-text h4 {
+                font-weight: 900;
+            }
+
+            .reviewer-image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                max-width: 145px;
+            }
+
+            /*============ review area style end hare ======== */
+
+            /*========== imagine area style start hare =========== */
+
+            .imagine-title {
+                padding-block: 25px;
+                background: #142E53;
+            }
+
+            .imagine-title h2 {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .imagine-wrapper {
+                padding-block: 25px;
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .waking-up-card {
+                display: flex;
+                align-items: center;
+            }
+
+            .waking-left-content {
+                flex: 1;
+                padding: 20px;
+                max-width: 640px;
+            }
+
+            .waking-left-content ul {
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .waking-left-content ul li {
+                display: flex;
+                align-items: baseline;
+                gap: 5px;
+            }
+
+            .waking-left-content ul li span {
+                flex: 1;
+            }
+
+            .waking-right-card {
+                display: flex;
+                gap: 3px;
+                background: #4AC2C5;
+                flex: 1;
+                max-width: 440px;
+            }
+
+            .waking-right-card h4 {
+                color: #4AC2C5;
+                text-align: center;
+                font-family: var(--font-montsarrat);
+                font-size: 32px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: 109.375%;
+                padding-block: 15px;
+                background: #142E53;
+            }
+
+            .before-condition,
+            .after-condition {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+            }
+
+            .waking-right-card img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                flex: 1;
+            }
+
+            /*========= waking up area style end hare ======== */
+
+            /*======= start today area style start hare ====== */
+
+            .start-today-wrapper {
+                padding-block: 25px;
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+                max-width: 980px;
+                margin-inline: auto;
+            }
+
+            .start-today-content {
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .ticking-wrapper {
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+                padding-bottom: 25px;
+            }
+
+            .ticking-content-wp {
+                display: flex;
+                align-items: center;
+                gap: 30px;
+            }
+
+            .ticking-left-content {
+                display: flex;
+                flex: 1;
+                max-width: 720px;
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .ticking-image {
+                width: 310px;
+                height: 310px;
+                position: relative;
+                z-index: 2;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-top: -16px;
+            }
+
+            .ticking-image img {
+                max-width: 188px;
+            }
+
+            .ticking-image::before {
+                content: "";
+                display: block;
+                width: 310px;
+                height: 310px;
+                border-radius: 50%;
+                background: #4AC2C5;
+                position: absolute;
+                left: 50%;
+                top: 50%;
+                transform: translate(-50%, -50%);
+                z-index: -1;
+            }
+
+            .get-bioflush-card {
+                padding-top: 25px;
+                padding-bottom: 50px;
+                background: #142E53;
+            }
+
+            .get-bioflush-wp {
+                max-width: 980px;
+                margin-inline: auto;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 25px;
+            }
+
+            .get-bioflush-wp h2 {
+                max-width: 100%;
+                color: #fff;
+            }
+
+            .get-bioflush-wp a {
+                color: #FFF;
+                text-align: center;
+                font-family: var(--font-montsarrat);
+                font-size: 40px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: 87.5%;
+                display: flex;
+                padding: 20px;
+                justify-content: center;
+                align-items: center;
+                gap: 10px;
+                border-radius: 50px;
+                background: #4AC2C5;
+                box-shadow: 4px 7px 0 0 #058588;
+            }
+
+            .get-bioflush-wp a:hover {
+                background: #0078d7;
+                box-shadow: 4px 7px 0 0 #138bee;
+            }
+
+            /*============ start today area style end hare ======== */
+
+            /*============ footer area style start hare =========== */
+
+            .footer-area {
+                padding-block: 40px;
+                background: #373737;
+                color: #fff;
+            }
+
+            .footer-wrpper {
+                display: flex;
+                flex-direction: column;
+                font-family: "Nunito Sans", sans-serif;
+                align-items: center;
+                gap: 29px;
+                max-width: 730px;
+                margin-inline: auto;
+            }
+
+            .footer-links ul {
+                display: flex;
+                align-items: center;
+                gap: 5px;
+            }
+
+            .footer-links ul li {
+                color: #FFF;
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 20px;
+            }
+
+            .footer-links ul li a {
+                text-decoration: underline;
+            }
+
+            .footer-content {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .footer-content p {
+                color: #FFF;
+                text-align: center;
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 166.667%;
+            }
+
+            .ticking-left-content p:nth-child(3) {
+                font-size: 22px;
+            }
+
+            .start-today-area {
+                background: #EEE;
+            }
+
+            /*=========== responsive css ========== */
+
+            @media screen and (min-width: 1200px) {
+                .container {
+                    max-width: 1080px;
+                }
+            }
+
+            /*
+        ====================================
+        Medium Screen - Others
+        ====================================
+        */
+
+            @media screen and (min-width: 992px) and (max-width: 1199px) {
+                /* meet bioflush area  */
+                .meet-bioflush-image {
+                    top: 200px;
+                    right: -15px;
+                    width: 300px;
+                    height: 300px;
+                }
+            }
+
+            /*
+        ====================================
+        Small Screen - Tablate
+        ====================================
+        */
+
+            @media screen and (min-width: 768px) and (max-width: 991px) {
+                /* hero area  */
+                .hero-wrapper h2 {
+                    font-size: 40px;
+                }
+                .hero-card {
+                    flex-direction: column;
+                }
+                .hero-card-left {
+                    width: 100%;
+                }
+                .hero-bottom p {
+                    font-size: 26px;
+                }
+                .section-title {
+                    font-size: 40px;
+                }
+                /* meet bioflush area  */
+                .meet-bioflush-image {
+                    width: 308px;
+                    height: 308px;
+                    position: unset;
+                    margin-inline: auto;
+                }
+                .meet-bioflush-btm {
+                    gap: 40px;
+                }
+                /* act now area  */
+                .act-now-images {
+                    position: unset;
+                    justify-content: center;
+                }
+                .act-now-btm {
+                    flex-direction: column;
+                }
+                .act-now-btm-left p {
+                    line-height: 109.75%;
+                }
+                .waking-up-card {
+                    flex-direction: column;
+                }
+            }
+
+            /*
+        ====================================
+        Small Screen - Mobile
+        ====================================
+        */
+
+            @media screen and (max-width: 767px) {
+                /* hero area  */
+                .hero-wrapper h2 {
+                    font-size: 32px;
+                    line-height: 109%;
+                }
+                .hero-card {
+                    flex-direction: column;
+                }
+                .hero-card-left {
+                    width: 100%;
+                }
+                .hero-bottom p {
+                    font-size: 23px;
+                    line-height: 130%;
+                }
+                /* solutions area  */
+                .section-title {
+                    font-size: 32px;
+                    line-height: 109%;
+                }
+                .problem-card {
+                    flex-direction: column;
+                }
+                /* meet bioflush area  */
+                .meet-bioflush-image {
+                    width: 308px;
+                    height: 308px;
+                    position: unset;
+                    margin-inline: auto;
+                }
+                .meet-bioflush-btm {
+                    gap: 25px;
+                    flex-direction: column;
+                }
+                .bioflush-image img {
+                    max-width: 211px;
+                }
+                .how-work-bottom {
+                    flex-direction: column;
+                    align-items: center;
+                }
+                /* act now area  */
+                .act-now-images {
+                    position: unset;
+                    justify-content: center;
+                }
+                .act-now-btm {
+                    flex-direction: column;
+                }
+                .act-now-btm-left p {
+                    line-height: 109.75%;
+                }
+                .act-now-btm-left {
+                    text-align: center;
+                }
+                .waking-up-card {
+                    flex-direction: column;
+                }
+                .ticking-content-wp {
+                    flex-direction: column;
+                }
+            }
+
+            /*
+        ====================================
+        Xtra Small Screen - Small Mobile
+        ====================================
+        */
+
+            @media screen and (max-width: 576px) {
+                .container {
+                    padding-inline: 20px;
+                }
+                .single-review-card {
+                    flex-direction: column;
+                }
+                .reviewer-image img {
+                    max-width: 100%;
+                    height: 190px;
+                }
+                .hero-card-left ul li {
+                    width: 100%;
+                }
+                .work-peragraph {
+                    gap: 35px;
+                }
+                .work-peragraph ul {
+                    gap: 35px;
+                }
+                .work-result-content ul {
+                    gap: 27.5px;
+                }
+                .act-now-top-area {
+                    padding: 15px;
+                }
+                .act-now-images {
+                    margin-top: -12px;
+                    padding-bottom: 45px;
+                }
+                .act-now-images .image-two {
+                    margin-bottom: -45px;
+                }
+                .act-btm-image {
+                    height: 227px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <!-- hero area start hare  -->
+        <section class="hero-area">
+            <div class="container">
+                <div class="hero-wrapper">
+                    <h2>The <span>“Supertoxin”</span> Time Bomb Inside Your Gut </h2>
+                    <h5>What if your belly bloat, brain fog, and stubborn fatigue weren't "getting older"... but HIDDEN poisons fermenting inside you every single day?</h5>
+                    <h4>The Hidden Danger Nobody Talks About</h4>
+                    <div class="pera-box">
+                        <p>Let’s get brutally honest for a second...</p>
+                        <p>If you’re constipated—even just a couple days a week—you’re carrying around <br>
+                            <strong>more than just discomfort.</strong>
+                        </p>
+                        <p>That backed-up waste? It’s not sitting there quietly.</p>
+                        <p>It’s <strong>rotting. Fermenting. Leaking poisons.</strong>
+                        </p>
+                        <p>And those poisons don’t stay in your gut.</p>
+                        <p>They reabsorb into your bloodstream, where they <strong>spread through your whole body.</strong>
+                        </p>
+                        <p>Scientists call this phenomenon <strong>"auto-intoxication."</strong>
+                        </p>
+                        <p>I call it the <strong>Supertoxin Time Bomb.</strong>
+                        </p>
+                        <p>Why? Because every single day you don’t "go," those poisons <strong>multiply—</strong>
+                            <br> until one day, they "go off" as:
+                        </p>
+                    </div>
+                </div>
+                <div class="hero-card">
+                    <div class="hero-card-left">
+                        <ul>
+                            <li>Stubborn weight gain</li>
+                            <li>Bloated, puffy belly</li>
+                            <li>All-day fatigue that sleep can’t fix</li>
+                            <li>Brain fog, forgetfulness, and scattered focus</li>
+                            <li>Skin flare-ups, rashes, <br class="d-sm-none"> dullness</li>
+                            <li>Even painful inflammation and long-term illness</li>
+                        </ul>
+                    </div>
+                    <div class="hero-image">
+                        <img src="images/hero-img.png" alt="">
+                    </div>
+                </div>
+                <div class="hero-bottom">
+                    <p>This is NOT just "getting older." <br> This is a toxic crisis building inside you. </p>
+                    <p>
+                        <strong>And every day you wait to fix it… the clock keeps ticking.</strong>
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- hero area end hare  -->
+        <!-- solutions area start hare  -->
+        <section class="solution-area">
+            <div class="container">
+                <div class="solution-wrapper">
+                    <h2 class="section-title">
+                        <span>Why "Solutions" You’ve Tried</span> <br class="d-sm-none"> Don’t Work
+                    </h2>
+                    <div class="tried-things">
+                        <h4>You’ve probably tried things like:</h4>
+                        <ul>
+                            <li>Fiber powders that bloat you like a balloon</li>
+                            <li>Harsh laxatives that force everything out (and leave you drained)</li>
+                            <li>Prunes, psyllium, or “detox teas” that barely make a dent</li>
+                        </ul>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-image">
+                            <img src="images/problem-image.png" alt="">
+                        </div>
+                        <div class="problem-contents">
+                            <h4>Here’s the problem:</h4>
+                            <p>These aren’t fixing the root cause.</p>
+                            <p>They don’t stop the fermentation. </p>
+                            <p>They don’t neutralize the poisons.</p>
+                            <p>At best, they give you a temporary push. At worst, they make you more dependent and less regular.</p>
+                            <p>If you’ve ever wondered why nothing seems to work… it’s because you’ve been treating the <strong>symptom</strong>, not the <strong>source</strong>. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- solution aera end hare  -->
+        <!-- meet bioflush area start hare  -->
+        <section class="meet-bioflush-area">
+            <div class="container">
+                <div class="meet-bioflush-wrapper">
+                    <h2 class="section-title">
+                        <span>Meet BioFlush —</span>
+                        <br>The 7-Day Reset
+                    </h2>
+                    <div class="meet-peragraph">
+                        <p>I created BioFlush because I was tired of suffering in silence.</p>
+                        <p>For years, I struggled with:</p>
+                    </div>
+                    <ul>
+                        <li>❌ Painful bloating that made me loosen my belt after every meal</li>
+                        <li>❌ Days without “going,” followed by frantic bathroom runs</li>
+                        <li>❌ Embarrassing gas that kept me from feeling confident</li>
+                        <li>❌ Brain fog so bad I’d forget what I was saying mid-sentence</li>
+                    </ul>
+                    <div class="meet-bioflush-image">
+                        <img src="images/man-having-back-pain.png" alt="">
+                    </div>
+                    <div class="meet-peragraph">
+                        <p>Doctors gave me the same advice: "Eat more fiber."</p>
+                        <p>Friends told me to "drink more water."</p>
+                        <p>Nothing worked.</p>
+                        <p>So I started digging into the research.</p>
+                        <p>And that’s when I discovered something shocking:</p>
+                        <p>The problem wasn’t just constipation.</p>
+                        <p>It was the toxic overload constipation was creating.</p>
+                        <p>That insight changed everything.</p>
+                    </div>
+                    <div class="meet-bioflush-btm">
+                        <div class="dr-image">
+                            <img src="images/following-scientific-principles.png" alt="">
+                        </div>
+                        <div class="meet-peragraph">
+                            <p>I worked with researchers, nutritionists, and formulators to develop something that would:</p>
+                            <ul>
+                                <li>Gently clear out old, stuck waste without cramping or urgency</li>
+                                <li>Neutralize toxins before they could leak into my blood</li>
+                                <li>Reset my body’s natural rhythm so I could finally go like clockwork again</li>
+                            </ul>
+                            <p>And after months of testing...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- meet bioflush area end hare  -->
+        <!-- born area start hare  -->
+        <section class="bioflush-born-area">
+            <div class="container">
+                <div class="bioflush-wrapper">
+                    <h2 class="section-title">
+                        <span>BioFlush was born.</span>
+                    </h2>
+                    <div class="bioflush-image">
+                        <img src="images/bioflush-image.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- bioflush born area end hare  -->
+        <!-- how work area start hare  -->
+        <section class="how-work-area">
+            <div class="container">
+                <div class="how-work-wrapper">
+                    <h2 class="section-title">How BioFlush Works (In Plain English)</h2>
+                    <div class="work-peragraph">
+                        <p>BioFlush is not another laxative.</p>
+                        <p>It’s a <strong>reset button.</strong>
+                        </p>
+                        <p class="d-md-none">Inside every capsule is a powerful blend of plant-based nutrients and prebiotic fibers that:</p>
+                        <ul>
+                            <li>Hydrate and soften stuck waste <span>so it slides out effortlessly</span>
+                            </li>
+                            <li>Bind and neutralize toxins <span>before they leak into your bloodstream</span>
+                            </li>
+                            <li>Feed the good bacteria <span>in your gut so your bowels remember how to move naturally</span>
+                            </li>
+                        </ul>
+                        <p>Reset your rhythm so you’re not forcing your body—you’re working with it</p>
+                    </div>
+                    <h4>The result?</h4>
+                </div>
+                <div class="how-work-bottom">
+                    <div class="work-image">
+                        <img src="images/work-img.png" alt="">
+                    </div>
+                    <div class="work-result-content">
+                        <ul>
+                            <li>
+                                <div class="icon">
+                                    <img src="images/check-icon.svg" alt="">
+                                </div>
+                                <span>You start going naturally and regularly—without pain, panic, or strain</span>
+                            </li>
+                            <li>
+                                <div class="icon">
+                                    <img src="images/check-icon.svg" alt="">
+                                </div>
+                                <span>You feel lighter and flatter in just days</span>
+                            </li>
+                            <li>
+                                <div class="icon">
+                                    <img src="images/check-icon.svg" alt="">
+                                </div>
+                                <span>Your energy rebounds like you flipped a hidden switch</span>
+                            </li>
+                            <li>
+                                <div class="icon">
+                                    <img src="images/check-icon.svg" alt="">
+                                </div>
+                                <span>Your mind feels sharper, clearer, calmer</span>
+                            </li>
+                            <li>
+                                <div class="icon">
+                                    <img src="images/check-icon.svg" alt="">
+                                </div>
+                                <span>Even your skin looks brighter</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="work-btm-text">All from a gentle <br class="d-md-none"> 7-day reset. </div>
+            </div>
+        </section>
+        <!-- how work area end hare  -->
+        <!-- act now area start hare  -->
+        <section class="act-now-area">
+            <div class="container">
+                <div class="act-now-wrapper">
+                    <div class="act-now-top-area">
+                        <h2 class="section-title">Why You Must <br>
+                            <span>Act Now</span>
+                        </h2>
+                        <p>Every single day you don’t "go" is another day those toxins pile up inside you.</p>
+                        <p>That’s why constipation is linked to:</p>
+                        <ul>
+                            <li>⚠️ Chronic fatigue</li>
+                            <li>⚠️ Weight gain</li>
+                            <li>⚠️ Inflammation</li>
+                            <li>⚠️ Brain fog</li>
+                            <li>⚠️ Mood swings</li>
+                        </ul>
+                        <p>This is a time bomb you cannot ignore.</p>
+                        <div class="act-now-images">
+                            <img src="images/act-now-img-1.png" alt="" class="image-one">
+                            <img src="images/act-now-img-2.png" alt="" class="image-two">
+                        </div>
+                    </div>
+                    <div class="act-now-btm">
+                        <div class="act-now-btm-left">
+                            <p>The good news?</p>
+                            <p>You don’t have to live with it anymore.</p>
+                            <p>BioFlush gives you a way to <strong>defuse the bomb—fast.</strong>
+                            </p>
+                        </div>
+                        <div class="act-btm-image">
+                            <img src="images/bioflush-image.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- act now area end hare  -->
+        <!-- review area start hare  -->
+        <section class="review-area">
+            <div class="container">
+                <div class="review-wrapper">
+                    <h2 class="section-title">
+                        <span>What Real People</span> Are Saying
+                    </h2>
+                    <div class="single-review-card">
+                        <div class="reviewer-image">
+                            <img src="images/reviewer-img1.png" alt="">
+                        </div>
+                        <div class="feedback-text">
+                            <p>"I finally feel normal again. No more bloat, no more panic. Just steady, healthy, easy bathroom trips."</p>
+                            <h4>– Melissa R.</h4>
+                        </div>
+                    </div>
+                    <div class="single-review-card">
+                        <div class="reviewer-image">
+                            <img src="images/reviewer-img2.png" alt="">
+                        </div>
+                        <div class="feedback-text">
+                            <p>"In 7 days I lost 6 pounds of waste and bloat. My jeans fit again, and my energy is back."</p>
+                            <h4>– Dave H.</h4>
+                        </div>
+                    </div>
+                    <div class="single-review-card">
+                        <div class="reviewer-image">
+                            <img src="images/reviewer-img3.png" alt="">
+                        </div>
+                        <div class="feedback-text">
+                            <p>"I’ve tried everything for years. BioFlush is the first thing that actually worked—and I don’t have to rely on it forever."</p>
+                            <h4>– Claire S.</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- review area end hare  -->
+        <!-- imagine area start hare  -->
+        <section class="imagine-area">
+            <div class="imagine-title">
+                <div class="container">
+                    <h2 class="section-title">
+                        <span>Imagine Your Life After BioFlush</span>
+                    </h2>
+                </div>
+            </div>
+            <div class="container">
+                <div class="imagine-wrapper">
+                    <p class="text-center">Picture waking up in a week and:</p>
+                    <div class="waking-up-card">
+                        <div class="waking-left-content">
+                            <ul>
+                                <li>
+                                    <div class="icon">
+                                        <img src="images/check-icon.svg" alt="">
+                                    </div>
+                                    <span>Your belly feels flat instead of puffy</span>
+                                </li>
+                                <li>
+                                    <div class="icon">
+                                        <img src="images/check-icon.svg" alt="">
+                                    </div>
+                                    <span>Your brain feels focused and clear</span>
+                                </li>
+                                <li>
+                                    <div class="icon">
+                                        <img src="images/check-icon.svg" alt="">
+                                    </div>
+                                    <span>You have steady energy all day long</span>
+                                </li>
+                                <li>
+                                    <div class="icon">
+                                        <img src="images/check-icon.svg" alt="">
+                                    </div>
+                                    <span>You slip into your jeans without feeling "stuffed"</span>
+                                </li>
+                                <li>
+                                    <div class="icon">
+                                        <img src="images/check-icon.svg" alt="">
+                                    </div>
+                                    <span>You look in the mirror and see brighter eyes, clearer skin, and a healthier you</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="waking-right-card">
+                            <div class="before-condition">
+                                <h4>Before</h4>
+                                <img src="images/before-condition.png" alt="">
+                            </div>
+                            <div class="before-condition">
+                                <h4>After</h4>
+                                <img src="images/after-condition.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-center">That’s what happens when you finally <strong>reset your gut and flush the toxins.</strong>
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- waking up area end hare  -->
+        <!-- start today area start hare  -->
+        <section class="start-today-area">
+            <div class="container">
+                <div class="start-today-wrapper">
+                    <div class="section-title">Your <span>7-Day Reset</span> Starts Today </div>
+                    <div class="start-today-content">
+                        <p>BioFlush isn’t just about "going to the bathroom."</p>
+                        <div>
+                            <p>It’s about reclaiming:</p>
+                            <ul>
+                                <li>✅ Your health</li>
+                                <li>✅ Your confidence</li>
+                                <li>✅ Your energy</li>
+                                <li>✅ Your freedom</li>
+                            </ul>
+                        </div>
+                        <p>Because when you’re not carrying around a toxic waste pile inside you… <br> everything in your life feels lighter. </p>
+                    </div>
+                </div>
+                <div class="ticking-wrapper">
+                    <div class="section-title">
+                        <span>Don’t Wait — <br>
+                        </span>The Clock Is Ticking
+                    </div>
+                    <div class="ticking-content-wp">
+                        <div class="ticking-left-content">
+                            <p>Every day you wait, the Supertoxin time bomb keeps ticking.</p>
+                            <p>Why risk another week of bloat, fatigue, and brain fog...</p>
+                            <p>When you could be just soab <strong>7 days away</strong> from feeling like yourself again? </p>
+                            <p>Defuse the time bomb inside your gut.</p>
+                            <p>Reclaim your health—before it explodes.</p>
+                        </div>
+                        <div class="ticking-image">
+                            <img src="images/bioflush-image.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="get-bioflush-card">
+                <div class="get-bioflush-wp">
+                    <h2 class="section-title">👉 Click the button below to start your <span>BioFlush 7-Day Reset</span> today. </h2>
+                    <a href="#" class="get-bioflush-btn">Get BioFlush Today</a>
+                </div>
+            </div>
+        </section>
+        <!-- start today area end hare  -->
+        <!-- footer area start hare  -->
+        <footer class="footer-area">
+            <div class="container">
+                <div class="footer-wrpper">
+                    <div class="footer-logo">
+                        <a href="index.html">
+                            <img src="images/logo.svg" alt="">
+                        </a>
+                    </div>
+                    <div class="footer-links">
+                        <ul>
+                            <li>
+                                <a href="https://www.peakbiome.com/legal/terms/" target="_blank">Terms</a>
+                            </li>
+                            <li>|</li>
+                            <li>
+                                <a href="https://www.peakbiome.com/legal/privacy/" target="_blank">Privacy Policy</a>
+                            </li>
+                            <li>|</li>
+                            <li>
+                                <a href="https://www.peakbiome.com/legal/disclaimers/" target="_blank">Disclaimers</a>
+                            </li>
+                            <li>|</li>
+                            <li>
+                                <a href="https://support.peakbiome.com/support/home" target="_blank">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer-content">
+                        <p>Copyright © 2024 Peak Biome Inc. All Rights Reserved.</p>
+                        <p>ClickBank is the retailer of products on this site. CLICKBANK® is a registered trademark of Click Sales Inc., a Delaware corporation located at 1444 S. Entertainment Ave., Suite 410 Boise, ID 83709, USA and used by permission. ClickBank's role as retailer does not constitute an endorsement, approval or review of these products or any claim, statement or opinion used in promotion of these products.</p>
+                        <p>We’re confident that you’ll love our products but if you’re not completely satisfied for any reason, keep your opened bottle(s) and your unopened bottle(s) within 6 months of purchase for a full refund, minus shipping and handling. Return shipping is the responsibility of the customer. Contact our customer happiness team at support@peakbiome.com for more information. You can view return instructions here. Special offers are not valid on previous purchases and can not be combined with other offers or discounts.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
